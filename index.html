@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sudut Jatim.News</title>
+    <meta name="description" content="Portal Berita Terpercaya dari Jawa Timur — SudutJatim.News" />
+    <style>
+        :root{
+            --accent-dark: #990000;
+            --accent: #b30000;
+            --bg: #f5f5f5;
+            --card-bg: #ffffff;
+            --text: #222;
+            --muted: #666;
+            --radius: 10px;
+            --container-w: 1100px;
+        }
+        *{box-sizing:border-box}
+        html,body{height:100%}
+        body {
+            font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: var(--bg);
+            color: var(--text);
+            -webkit-font-smoothing:antialiased;
+            -moz-osx-font-smoothing:grayscale;
+            line-height:1.45;
+        }
+        .skip-link{position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden;}
+        .skip-link:focus{left: 10px; top: 10px; width: auto; height: auto; padding: 8px 12px; background: #000; color: #fff; z-index: 1000; border-radius: 4px; text-decoration: none;}
+        header { background: var(--accent-dark); color: #fff; padding: 20px 10px; text-align: center; }
+        header .brand { margin:0; font-size: 1.6rem; letter-spacing: 0.5px; }
+        header p { margin:6px 0 0; font-size: 0.95rem; color: #fee; }
+        nav { background: var(--accent); color: #fff; }
+        nav .nav-inner{ max-width: var(--container-w); margin: 0 auto; padding: 10px; display:flex; gap:12px; flex-wrap:wrap; align-items:center; justify-content:center; }
+        nav a{ color:#fff; text-decoration:none; font-weight:600; padding:6px 8px; border-radius:6px; transition: background .15s, transform .06s; font-size:0.95rem; }
+        nav a:hover, nav a:focus{ background: rgba(255,255,255,0.08); outline: none; transform: translateY(-1px); }
+        .container{ max-width: var(--container-w); margin: 18px auto; padding: 0 16px; }
+        .headline{ background: var(--card-bg); padding: 14px; margin-bottom: 18px; border-radius: var(--radius); box-shadow: 0 1px 4px rgba(0,0,0,0.06); overflow:hidden; }
+        .headline img{ width:100%; height:320px; object-fit:cover; border-radius: calc(var(--radius) - 2px); display:block; margin-bottom:12px; }
+        .headline h2{ margin:8px 0 6px; font-size:1.4rem; }
+        .headline p{ margin:0; color:var(--muted); }
+        .news-grid{ display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:18px; }
+        .news-card{ background: var(--card-bg); border-radius: var(--radius); padding:12px; box-shadow: 0 1px 4px rgba(0,0,0,0.05); display:flex; flex-direction:column; gap:10px; }
+        .news-card img{ width:100%; height:160px; object-fit:cover; border-radius: 8px; display:block; }
+        .news-card h3{ margin:0; font-size:1.05rem; }
+        .news-card p{ margin:0; color:var(--muted); font-size:0.95rem; flex:1; }
+        .news-card time{ display:block; color:var(--muted); font-size:0.85rem; margin-top:8px; }
+        footer{ background: var(--accent-dark); color:#fff; padding:18px 10px; text-align:center; margin-top:26px; }
+        a:focus, button:focus { outline: 3px solid rgba(153,0,0,0.2); outline-offset: 2px; }
+        @media (max-width:480px){ .headline img{ height:200px; } .news-card img{ height:120px; } header .brand{ font-size:1.25rem; } }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+    <header role="banner">
+        <h1 class="brand">SudutJatim.News</h1>
+        <p>Portal Berita Terpercaya dari Jawa Timur</p>
+    </header>
+    <nav role="navigation" aria-label="Menu utama">
+        <div class="nav-inner">
+            <a href="#" aria-current="page">Beranda</a>
+            <a href="#">Nasional</a>
+            <a href="#">Politik</a>
+            <a href="#">Pendidikan</a>
+            <a href="#">Opini</a>
+            <a href="#">Esai</a>
+            <a href="#">Puisi</a>
+            <a href="#">Desa</a>
+            <a href="#">Kuliner</a>
+            <a href="#">Gaya Hidup</a>
+        </div>
+    </nav>
+
+    <main id="main-content" class="container" role="main">
+        <article class="headline" aria-labelledby="headline-title">
+            <img src="assets/images/placeholder-headline.jpg" alt="Foto utama headline" loading="lazy" />
+            <h2 id="headline-title">Judul Berita Headline Utama</h2>
+            <p>Lead berita singkat untuk menarik pembaca ke artikel utama. Gunakan kalimat yang padat dan informatif agar pembaca tertarik membaca lebih lanjut.</p>
+        </article>
+
+        <section class="news-grid" aria-label="Berita terbaru">
+            <!-- Kartu berita yang memakai gambar Anda (URL Postimages terbaru) -->
+            <article class="news-card">
+                <a href="articles/warga-bangun-jalan-swadaya.html" style="color:inherit; text-decoration:none;">
+                    <img
+                         src="https://i.postimg.cc/PJwKhMcB/warga-gotong-royong-bersihkan-material-longsor-di-bukit-menoreh-169.jpg"
+                         alt="Warga gotong-royong bersihkan material longsor di Bukit Menoreh"
+                         loading="lazy" />
+                    <h3>Warga Bangun Jalan Secara Swadaya, Pemerintah Desa Absen dari Proses Perbaikan</h3>
+                </a>
+                <p>Warga sebuah desa menunjukkan kekompakan membangun akses jalan secara swadaya setelah pengajuan perbaikan dianggap tak mendapat respons dari pemerintah desa.</p>
+                <time datetime="2025-12-12">12 Desember 2025</time>
+            </article>
+
+            <article class="news-card">
+                <img src="https://via.placeholder.com/600x400" alt="Gambaran berita 1" />
+                <h3>Judul Berita 1</h3>
+                <p>Cuplikan berita pertama yang menarik pembaca untuk mengklik dan membaca artikel lengkapnya.</p>
+                <time datetime="2025-12-12">12 Desember 2025</time>
+            </article>
+
+            <article class="news-card">
+                <img src="https://via.placeholder.com/600x400" alt="Gambaran berita 2" />
+                <h3>Judul Berita 2</h3>
+                <p>Cuplikan berita kedua yang ringkas namun informatif untuk meningkatkan klik-through.</p>
+                <time datetime="2025-12-11">11 Desember 2025</time>
+            </article>
+
+            <article class="news-card">
+                <img src="https://via.placeholder.com/600x400" alt="Gambaran berita 3" />
+                <h3>Judul Berita 3</h3>
+                <p>Cuplikan berita ketiga yang menggugah minat pembaca dan menjelaskan inti berita.</p>
+                <time datetime="2025-12-10">10 Desember 2025</time>
+            </article>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        &copy; 2025 SudutJatim.News. Semua hak cipta dilindungi.
+    </footer>
+</body>
+</html>
